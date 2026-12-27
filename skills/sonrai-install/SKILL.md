@@ -116,7 +116,7 @@ docker run -d --name sonrai --restart unless-stopped \
 |---|---|
 | `ghcr.io/nifanle7/sonrai:latest` | **主发布渠道**，国内通常可达，推荐 |
 | `uncoverman/sonrai:latest` | Docker Hub 备份源，国内需配合镜像加速器 |
-| 固定版本 tag | 生产建议固定版本（如 `0.5.7`），避免 `latest` 意外升级；预发布 `-rc` 不会更新 `latest` |
+| 固定版本 tag | 主库发布 tag **不带 `v` 前缀**（如 `0.6.1`），与镜像 tag 一致；生产建议固定版本，避免 `latest` 意外升级；预发布 `-rc` 不会更新 `latest` |
 
 国内加速示例（Docker Hub 源）：
 ```bash
