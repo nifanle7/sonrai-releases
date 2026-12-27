@@ -1,0 +1,35 @@
+{
+  "$schema": "./official.schema.json",
+  "version": 1,
+  "description": "Sonrai 官方插件索引（主库发布的版本化清单）。构建期按此索引预装固定版本 zip；服务端按 TTL 探查远端更新，安装时按 id 强制校验 sha256。",
+  "plugins": [
+    {
+      "id": "official.galaxy-xmas-tree",
+      "name": "星河圣诞树",
+      "version": "1.5.2",
+      "author": "Sonrai",
+      "license": "MIT",
+      "description": "随音乐呼吸的 3D 粒子圣诞树，程序化生成零外部资源",
+      "media": "music",
+      "repo": "https://github.com/nifanle7/galaxy-xmas-tree-sonrai-plugin",
+      "url": "https://github.com/nifanle7/galaxy-xmas-tree-sonrai-plugin/releases/download/v1.5.2/official.galaxy-xmas-tree-1.5.2.zip",
+      "sha256": "630b32a015402856aa9e0cb0ea43dae055ee5a7c4cebdfbb4c9b11937942afcd",
+      "builtin": false,
+      "channel": "official"
+    },
+    {
+      "id": "official.forest-concert",
+      "name": "森林音乐会",
+      "version": "3.2.0",
+      "author": "Sonrai",
+      "license": "MIT",
+      "description": "森林主题音乐可视化舞台 · 松鼠歌手与萤火虫之夜",
+      "media": "music",
+      "repo": "https://github.com/nifanle7/forest-concert-sonrai-plugin",
+      "url": "https://github.com/nifanle7/forest-concert-sonrai-plugin/releases/download/v3.2.0/official.forest-concert-3.2.0.zip",
+      "sha256": "bc2c1301e68aa6f0d7a76546dc5d624427952dfbda3bc7a33c92c1945bcac7fc",
+      "builtin": false,
+      "channel": "official"
+    }
+  ]
+}
