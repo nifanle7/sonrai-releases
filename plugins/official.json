@@ -39,8 +39,8 @@
       "license": "MIT",
       "description": "随音乐随机浮现的回忆影集 · 照片墙",
       "media": "music",
-      "repo": "https://github.com/nifanle7/sonrai-releases/tree/main/plugins/bundled",
-      "url": "https://raw.githubusercontent.com/nifanle7/sonrai-releases/main/plugins/bundled/official.time-machine-1.0.0.zip",
+      "repo": "https://github.com/nifanle7/time-machine-sonrai-plugin",
+      "url": "https://github.com/nifanle7/time-machine-sonrai-plugin/releases/download/v1.0.0/official.time-machine-1.0.0.zip",
       "sha256": "7cc429c47ebbfb8eacad03ace1254952c618c52714c8bcb585c9dbd6e51d0e71",
       "builtin": false,
       "channel": "official"
