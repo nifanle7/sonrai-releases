@@ -30,6 +30,20 @@
       "sha256": "2259b3887a577a3c5d3c0b5ce64756b7a4d86e13f0c634d20e9282e5c8480398",
       "builtin": false,
       "channel": "official"
+    },
+    {
+      "id": "official.time-machine",
+      "name": "时光机",
+      "version": "1.0.0",
+      "author": "Sonrai",
+      "license": "MIT",
+      "description": "随音乐随机浮现的回忆影集 · 照片墙",
+      "media": "music",
+      "repo": "https://github.com/nifanle7/sonrai-releases/tree/main/plugins/bundled",
+      "url": "https://raw.githubusercontent.com/nifanle7/sonrai-releases/main/plugins/bundled/official.time-machine-1.0.0.zip",
+      "sha256": "7cc429c47ebbfb8eacad03ace1254952c618c52714c8bcb585c9dbd6e51d0e71",
+      "builtin": false,
+      "channel": "official"
     }
   ]
 }
